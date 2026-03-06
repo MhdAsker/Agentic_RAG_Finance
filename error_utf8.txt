@@ -1,0 +1,74 @@
+﻿python : 2026-03-07 
+00:31:20.625631: I tensorfl
+ow/core/util/port.cc:153] 
+oneDNN custom operations 
+are on. You may see 
+slightly different 
+numerical results due to 
+floating-point round-off 
+errors from different 
+computation orders. To 
+turn them off, set the 
+environment variable 
+`TF_ENABLE_ONEDNN_OPTS=0`.
+At line:1 char:1
++ python main.py 2> 
+error.txt
++ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecifi    ed: 
+(2026-03-07 00    
+:3...ONEDNN_OPTS=0    
+`.:String) [], Rem    
+oteException
+    + FullyQualifiedEr    
+rorId : NativeComm    
+andError
+ 
+2026-03-07 
+00:31:23.279266: I tensorfl
+ow/core/util/port.cc:153] 
+oneDNN custom operations 
+are on. You may see 
+slightly different 
+numerical results due to 
+floating-point round-off 
+errors from different 
+computation orders. To 
+turn them off, set the 
+environment variable 
+`TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\
+Users\asker\Anaconda3\Lib\s
+ite-packages\tf_keras\src\l
+osses.py:2976: The name tf.
+losses.sparse_softmax_cross
+_entropy is deprecated. 
+Please use tf.compat.v1.los
+ses.sparse_softmax_cross_en
+tropy instead.
+
+C:\Users\asker\Documents\Ge
+nAIProjects\Langgraph_exper
+iments\src\vector_store.py:
+42: LangChainDeprecationWar
+ning: The class 
+`HuggingFaceEmbeddings` 
+was deprecated in 
+LangChain 0.2.2 and will 
+be removed in 1.0. An 
+updated version of the 
+class exists in the 
+`langchain-huggingface 
+package and should be used 
+instead. To use it run 
+`pip install -U 
+`langchain-huggingface` 
+and import as `from 
+`langchain_huggingface 
+import 
+HuggingFaceEmbeddings``.
+  embeddings = HuggingFaceE
+mbeddings(model_name="all-M
+iniLM-L6-v2")

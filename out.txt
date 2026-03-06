@@ -1,0 +1,74 @@
+2026-03-07 00:35:35.806841: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-03-07 00:35:38.090691: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\asker\Anaconda3\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+C:\Users\asker\Documents\GenAIProjects\Langgraph_experiments\src\vector_store.py:42: LangChainDeprecationWarning: The class `HuggingFaceEmbeddings` was deprecated in LangChain 0.2.2 and will be removed in 1.0. An updated version of the class exists in the `langchain-huggingface package and should be used instead. To use it run `pip install -U `langchain-huggingface` and import as `from `langchain_huggingface import HuggingFaceEmbeddings``.
+  embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+
+==================================================
+QUERY: What was Apple's gross margin percentage in 2023, and what is the difference between that and the 2022 margin?
+==================================================
+
+---ROUTE QUESTION---
+---ROUTE JUMP TO RAG---
+---RETRIEVE---
+---GRADE DOCUMENTS---
+---GRADE: DOCUMENT RELEVANT---
+---GRADE: DOCUMENT NOT RELEVANT---
+---ASSESS GRADED DOCUMENTS---
+---DECISION: ALL DOCUMENTS NOT RELEVANT, TO WEB SEARCH---
+---WEB SEARCH---
+---GENERATE---
+---CALLING TOOL: calculator---
+---CALLING TOOL: calculator---
+
+---FINAL GENERATION---
+The gross margin percentage in 2023 was 44.1%, and the difference between that and the 2022 margin is 0.8%.
+
+
+
+==================================================
+QUERY: What is the latest news regarding Apple stock today?
+==================================================
+
+---ROUTE QUESTION---
+---ROUTE JUMP TO RAG---
+---RETRIEVE---
+---GRADE DOCUMENTS---
+---GRADE: DOCUMENT NOT RELEVANT---
+---GRADE: DOCUMENT NOT RELEVANT---
+---ASSESS GRADED DOCUMENTS---
+---DECISION: ALL DOCUMENTS NOT RELEVANT, TO WEB SEARCH---
+---WEB SEARCH---
+---GENERATE---
+---CALLING TOOL: web_search---
+---CALLING TOOL: web_search---
+---CALLING TOOL: web_search---
+---CALLING TOOL: calculator---
+---CALLING TOOL: web_search---
+
+---FINAL GENERATION---
+The latest news regarding Apple stock today is that it is trading lower after a major product week that produced mixed signals for investors. The company launched a broad AI-hardware refresh plus a surprise low-price entrant, the $599 MacBook Neo. The stock price is currently at $264.18, and there are concerns about potential bias in Apple News, with the US Federal Trade Commission sending a letter to Apple CEO Tim Cook to press for a review. Additionally, Apple has delayed major features to iOS 26.5 due to Siri AI testing failures.
+
+
+
+==================================================
+QUERY: Calculate the ratio of Apple's 2023 Operating income to Net income based on the 10-K.
+==================================================
+
+---ROUTE QUESTION---
+---ROUTE JUMP TO RAG---
+---RETRIEVE---
+---GRADE DOCUMENTS---
+---GRADE: DOCUMENT RELEVANT---
+---GRADE: DOCUMENT NOT RELEVANT---
+---ASSESS GRADED DOCUMENTS---
+---DECISION: ALL DOCUMENTS NOT RELEVANT, TO WEB SEARCH---
+---WEB SEARCH---
+---GENERATE---
+---CALLING TOOL: calculator---
+
+---FINAL GENERATION---
+The ratio of Apple's 2023 Operating income to Net income is approximately 1.18.
+
+
